@@ -26,13 +26,11 @@ I use AI as a development partner to help build, test, debug, and refine custom 
 
 | Project | Description | Visibility |
 | --- | --- | --- |
-| **Mabidax [Pro]+** | TTrades Fractal Model combined with the QT-Expansion Model. | 🔒 Private |
+| **Mabidax** | TTrades Fractal Model combined with the QT-Expansion Model. | 🔒 Private |
 | **Mabidax Trading Journal** | A offline journal to help record trades with a trade recapper, day recapper, weekly recapper. | 🔒 Private |
-| **4H Universal Model** | A custom TradingView indicator built around my 4H Universal Model workflow. | 🔒 Private |
 | **4H HTF** | Built around the 4H with HTF candles and line separators. | 🔒 Private |
 | **7H HTF** | Built around the 7H with HTF candles and line separators. | 🔒 Private |
 | **ADR Indicator** | Tracks Average Daily Range to assess the potential for further daily price expansion. | 🔒 Private |
-| **Trading Checklist** | Take A+ Setups with your own framework. | 🔒 Private |
 
 > These are personal projects. Their source code is kept in private repositories while I continue developing and refining them.
 
