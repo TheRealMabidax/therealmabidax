@@ -29,6 +29,7 @@ I use AI as a development partner to help build, test, debug, and refine custom 
 | **4H** - **7H** | Built around the 4H with HTF candles and line separators. | 🔒 Private |
 | **Mabidax** | Fractal Model combined with the QT-Expansion Model. | 🔒 Private |
 | **ADR Indicator** | Tracks Average Daily Range to assess the potential for further daily price expansion. | 🔒 Private |
+| **Expansion Model — Daily Checklist** | A offline checklist to keep you in check. | 🔒 Private |
 | **Mabidax Trading Journal** | A offline journal to help record trades with a trade recapper, day recapper, weekly recapper. | 🔒 Private |
 
 > These are personal projects. Their source code is kept in private repositories while I continue developing and refining them.
